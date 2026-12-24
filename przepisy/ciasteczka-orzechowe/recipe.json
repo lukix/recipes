@@ -1,0 +1,104 @@
+{
+  "przepis": "Ciasteczka orzechowe",
+  "źródło": "Przepis domowy i notatki z prób",
+  "porcje": 48,
+  "jednostka": "ciasteczko",
+  "uwagi": [
+    "32 sztuki — trochę za duże. Pieczenie 40 min, obrót blachy po 20 min.",
+    "48 sztuk — najlepsza wielkość. Czas pieczenia do potwierdzenia.",
+    "64 sztuki — nieco za małe i dużo lepienia. Pieczenie 25–35 min, obrót blachy w połowie."
+  ],
+  "zmiany": [
+    {
+      "składnik": "Porcja",
+      "oryginał": "96 sztuk",
+      "moja_wersja": "Połowa ilości mąki, masła, cukru i orzechów na 48 sztuk."
+    },
+    {
+      "składnik": "Jajka",
+      "oryginał": "1 jajko i 1 żółtko na pełną porcję",
+      "moja_wersja": "Na pół porcji wystarczy 1 całe jajko bez dodatkowego żółtka."
+    },
+    {
+      "składnik": "Pieczenie",
+      "oryginał": "160°C przez 5–10 min",
+      "moja_wersja": "W praktyce ciastka pieką się dłużej. Ustawienie z prób to 165°C, góra–dół, z obrotem blachy w połowie."
+    }
+  ],
+  "składniki": [
+    {
+      "nazwa": "Mąka tortowa",
+      "ilość": "150 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Masło",
+      "ilość": "100 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Cukier",
+      "ilość": "25 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Orzechy np. włoskie",
+      "ilość": "35 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Jajko",
+      "ilość": "1 szt. (ok. 50 g bez skorupki)",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Cukier puder",
+      "ilość": "do posypania",
+      "opcjonalny": false
+    }
+  ],
+  "pieczenie": {
+    "temperatura_C": 165,
+    "tryb": "góra–dół",
+    "szacowany_czas_min": [
+      30,
+      40
+    ],
+    "obrót": "180° w połowie"
+  },
+  "założenia": "Orzechy włoskie, masło 82%, jajko 50 g. Puder pominięty w wyliczeniach, ilość nieznana.",
+  "szacunkowe_kcal_całości": {
+    "Mąka tortowa": 518,
+    "Masło": 744,
+    "Cukier": 100,
+    "Orzechy np. włoskie": 229,
+    "Jajko": 72
+  },
+  "szacunkowe_makroskładniki_g_całości": {
+    "Mąka tortowa": {
+      "Białko": 13.5,
+      "Tłuszcz": 1.5,
+      "Węglowodany": 111
+    },
+    "Masło": {
+      "Białko": 0.7,
+      "Tłuszcz": 82,
+      "Węglowodany": 0.7
+    },
+    "Cukier": {
+      "Białko": 0,
+      "Tłuszcz": 0,
+      "Węglowodany": 25
+    },
+    "Orzechy np. włoskie": {
+      "Białko": 5.3,
+      "Tłuszcz": 22.8,
+      "Węglowodany": 2.5
+    },
+    "Jajko": {
+      "Białko": 6.3,
+      "Tłuszcz": 4.8,
+      "Węglowodany": 0.4
+    }
+  }
+}

@@ -1,0 +1,96 @@
+.tiles {
+  grid-template-columns: repeat(6, 1fr);
+}
+.ingredient {
+  background-image: url(ciastka.webp);
+  background-size: 300% 510%;
+  aspect-ratio: 1.32;
+  background-position: var(--x) var(--y);
+}
+.tiles div:nth-child(1) {
+  --x: 0%;
+  --y: 0%;
+}
+.tiles div:nth-child(2) {
+  --x: 50%;
+  --y: 0%;
+}
+.tiles div:nth-child(3) {
+  --x: 100%;
+  --y: 0%;
+}
+.tiles div:nth-child(4) {
+  --x: 0%;
+  --y: 24.6%;
+}
+.tiles div:nth-child(5) {
+  --x: 50%;
+  --y: 24.6%;
+}
+.tiles div:nth-child(6) {
+  --x: 100%;
+  --y: 24.6%;
+}
+main .tiles {
+  grid-template-columns: repeat(5, 1fr);
+  margin: 0 10px 10px;
+}
+.photo {
+  margin-top: auto;
+  background: url(ciastka.webp) left 54.6% / 202% auto;
+  aspect-ratio: 1.43;
+}
+.cut {
+  background-position: right 54.6%;
+}
+.done {
+  background-position: center bottom;
+  background-size: 100% auto;
+  aspect-ratio: 2.3;
+}
+.timing {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr;
+  text-align: center;
+  background: #fff0d9;
+  margin: 6px 14px 14px;
+  padding: 14px 0;
+  border-radius: 12px;
+}
+.timing b {
+  font-size: 21px;
+  display: block;
+}
+.timing span + span {
+  border-left: 1px solid #deb995;
+}
+details {
+  margin-top: 16px;
+  border-top: 1px solid #ebcba8;
+  font-size: 15px;
+  color: #624736;
+}
+summary {
+  padding: 12px 4px;
+  cursor: pointer;
+}
+li {
+  margin: 6px 0;
+}
+@media (max-width: 700px) {
+  .tiles,
+  main .tiles {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .timing {
+    font-size: 14px;
+    margin: 5px 8px 12px;
+  }
+  .timing b {
+    font-size: 16px;
+  }
+  .done {
+    background-size: 140%;
+    aspect-ratio: 1.8;
+  }
+}

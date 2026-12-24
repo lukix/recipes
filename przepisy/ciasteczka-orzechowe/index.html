@@ -4,13 +4,197 @@
     name="viewport"
     content="width=device-width,initial-scale=1"
   />
-  <title>Ciasteczka orzechowe · Moje przepisy</title
-  ><link rel="stylesheet" href="../../assets/base.css" />
-  <body class="placeholder">
+  <title>Ciasteczka orzechowe • Krok po kroku</title>
+  <link rel="stylesheet" href="../../assets/base.css" /><link
+    rel="stylesheet"
+    href="../../assets/recipe.css"
+  /><link
+    rel="stylesheet"
+    href="recipe.css"
+  /><!-- Różnice względem źródła zapisuj w recipe.json -->
+  <body>
     <a class="back" href="../../">← Wszystkie przepisy</a>
-    <main>
-      <h1>Ciasteczka orzechowe</h1>
-      <p>Przepis w przygotowaniu</p>
-    </main>
+    <div class="recipe" id="ciasteczka-orzechowe">
+      <header>
+        <h1>Ciasteczka orzechowe</h1>
+        <p>½ porcji · 48 sztuk · 165°C · góra–dół</p>
+      </header>
+      <input type="radio" name="view" id="view1" checked /><input
+        type="radio"
+        name="view"
+        id="view2"
+      /><input type="radio" name="view" id="view3" />
+      <nav aria-label="Widok przepisu">
+        <label for="view1">Przepis</label><label for="view2">Składniki</label
+        ><label for="view3">Porcje</label>
+      </nav>
+      <section>
+        <input type="radio" name="mode" id="mode1" checked /><input
+          type="radio"
+          name="mode"
+          id="mode2"
+        />
+        <nav aria-label="Układ składników">
+          <label for="mode1">Zdjęcia</label><label for="mode2">Lista</label>
+        </nav>
+        <div class="tiles">
+          <div>
+            <i class="ingredient"></i><span>Mąka tortowa</span><b>150 g</b>
+          </div>
+          <div><i class="ingredient"></i><span>Masło</span><b>100 g</b></div>
+          <div><i class="ingredient"></i><span>Cukier</span><b>25 g</b></div>
+          <div>
+            <i class="ingredient"></i><span>Orzechy np. włoskie</span
+            ><b>35 g</b>
+          </div>
+          <div>
+            <i class="ingredient"></i><span>Jajko</span
+            ><b>1 szt. (ok. 50 g bez skorupki)</b>
+          </div>
+          <div>
+            <i class="ingredient"></i><span>Cukier puder</span
+            ><b>do posypania</b>
+          </div>
+        </div>
+      </section>
+      <main>
+        <article class="wide">
+          <h2>Zagnieć ciasto</h2>
+          <div class="tiles">
+            <div>
+              <i class="ingredient"></i><span>Mąka tortowa</span><b>150 g</b>
+            </div>
+            <div><i class="ingredient"></i><span>Masło</span><b>100 g</b></div>
+            <div><i class="ingredient"></i><span>Cukier</span><b>25 g</b></div>
+            <div>
+              <i class="ingredient"></i><span>Orzechy np. włoskie</span
+              ><b>35 g</b>
+            </div>
+            <div>
+              <i class="ingredient"></i><span>Jajko</span
+              ><b>1 szt. (ok. 50 g bez skorupki)</b>
+            </div>
+          </div>
+          <p>
+            Orzechy zmiel tak, żeby zostały <b>drobne kawałki</b>. Zagnieć
+            wszystkie pięć składników w jednolite ciasto.
+          </p>
+        </article>
+        <article>
+          <h2>Podziel ciasto na 4 części</h2>
+          <p>
+            Każda po <b>ok. 90 g</b>. Z każdej ulep <b>12 kulek</b> po ok. 7,5
+            g.
+          </p>
+          <div class="photo"></div>
+        </article>
+        <article>
+          <h2>Uformuj 48 ciasteczek</h2>
+          <p>
+            Lekko spłaszcz kulki. Na każdej zrób nożem
+            <b>3 płytkie nacięcia</b>. Ułóż na blasze.
+          </p>
+          <div class="photo cut"></div>
+        </article>
+        <article class="wide">
+          <h2>Piecz w 165°C · góra–dół</h2>
+          <p>
+            Wstaw do nagrzanego piekarnika. Dla 48 sztuk przewiduj
+            <b>ok. 30–40 min</b>. To szacunek na podstawie prób z inną
+            wielkością ciastek.
+          </p>
+          <div class="timing">
+            <span><b>Start</b>Wstaw blachę</span
+            ><span><b>15–20 min</b>Obróć blachę o 180°</span
+            ><span><b>Od 25 min</b>Sprawdzaj kolor</span>
+          </div>
+          <p>
+            W połowie pieczenia zamień tył blachy z przodem. Wyjmij ciastka, gdy
+            lekko się zezłocą.
+          </p>
+        </article>
+        <article class="wide">
+          <h2>Oprósz cukrem pudrem</h2>
+          <div class="photo done"></div>
+        </article>
+      </main>
+      <div class="energy">
+        <b>48 ciasteczek</b>
+        <p><strong>ok. 35 kcal</strong> na sztukę</p>
+        <table>
+          <caption>
+            Szacunkowe wartości bez cukru pudru
+          </caption>
+          <thead>
+            <tr>
+              <th></th>
+              <th>1 szt.</th>
+              <th>48 szt.</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Energia</th>
+              <td>35 kcal</td>
+              <td>1663 kcal</td>
+            </tr>
+            <tr>
+              <th scope="row">Białko</th>
+              <td>0,5 g</td>
+              <td>25,8 g</td>
+            </tr>
+            <tr>
+              <th scope="row">Tłuszcz</th>
+              <td>2,3 g</td>
+              <td>111,1 g</td>
+            </tr>
+            <tr>
+              <th scope="row">Węglowodany</th>
+              <td>2,9 g</td>
+              <td>139,6 g</td>
+            </tr>
+          </tbody>
+        </table>
+        <small
+          >Przyjęto orzechy włoskie, masło 82% i 50 g jajka bez skorupki. Każde
+          10 g cukru pudru dodaje ok. 40 kcal do całej partii.</small
+        >
+      </div>
+      <details>
+        <summary>Próby pieczenia z połowy porcji · 165°C</summary>
+        <ul>
+          <li>
+            32 sztuki — trochę za duże. Pieczenie 40 min, obrót blachy po 20
+            min.
+          </li>
+          <li>
+            48 sztuk — najlepsza wielkość. Czas pieczenia do potwierdzenia.
+          </li>
+          <li>
+            64 sztuki — nieco za małe i dużo lepienia. Pieczenie 25–35 min,
+            obrót blachy w połowie.
+          </li>
+        </ul>
+      </details>
+      <details>
+        <summary>Zmiany względem oryginału</summary>
+        <ul>
+          <li>
+            Porcja — 96 sztuk. Połowa ilości mąki, masła, cukru i orzechów na 48
+            sztuk.
+          </li>
+          <li>
+            Jajka — 1 jajko i 1 żółtko na pełną porcję. Na pół porcji wystarczy
+            1 całe jajko bez dodatkowego żółtka.
+          </li>
+          <li>
+            Pieczenie — 160°C przez 5–10 min. W praktyce ciastka pieką się
+            dłużej. Ustawienie z prób to 165°C, góra–dół, z obrotem blachy w
+            połowie.
+          </li>
+        </ul>
+      </details>
+      <footer>Przepis domowy · własne próby pieczenia</footer>
+    </div>
   </body>
 </html>
