@@ -1,0 +1,20 @@
+.bro, .pot, .soup, .cut, .ingredient.ghee, .ingredient.cheese, .onion, .slices {
+  display:block;
+  background: url(brokul.webp) 0 0 / 201% auto;
+  aspect-ratio:1;
+  border-radius:12px;
+}
+.ingredient.ghee, .ingredient.cheese, .onion, .slices { background-image:url(dodatki.webp) }
+.cut, .ingredient.cheese { background-position:100% 0 }
+.pot, .onion { background-position:0 100% }
+.soup, .slices { background-position:100% 100% }
+figure { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin: auto 12px 12px; }
+figure:after { left:50% }
+.row { display:grid; grid-template-columns: 28% auto 28%; align-items:center; text-align:center; margin: 4px 14px 12px }
+.row .ingredient { justify-self:center }
+.row span { font-size:15px; padding:4px }
+.row b { display:block; font-size:23px }
+main .tiles { grid-template-columns:repeat(3,1fr); margin:0 10px }
+.pair { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:12px; margin:12px }
+.pair p { margin:0 0 8px }
+.pair b { display:block }

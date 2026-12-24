@@ -1,0 +1,107 @@
+{
+  "przepis": "Krem z brokułów",
+  "źródło": "https://aniagotuje.pl/przepis/krem-z-brokulow",
+  "porcje": 4,
+  "zmiany": [],
+  "masa_zupy_g": 1350,
+  "składniki": [
+    {
+      "nazwa": "Brokuł",
+      "ilość": "1 duży lub 2 małe · 1 kg",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Cebula",
+      "ilość": "2 średnie · 200 g przed obraniem",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Czosnek",
+      "ilość": "3 duże ząbki · ok. 15 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Masło klarowane",
+      "ilość": "3 łyżki · ok. 42 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Bulion warzywny",
+      "ilość": "3 szklanki · 750 ml · ok. 750 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Sól",
+      "ilość": "½ płaskiej łyżeczki",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Pieprz",
+      "ilość": "½ płaskiej łyżeczki",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Serek typu Philadelphia",
+      "ilość": "1 łyżka · ok. 15 g",
+      "opcjonalny": true
+    }
+  ],
+  "miary_orientacyjne": [
+    "Szklanka 250 ml, bulion ok. 1 g/ml, łyżka masła klarowanego 14 g, serka 15 g, duży ząbek 5 g."
+  ],
+  "szacunkowe_kcal_całości": {
+    "Brokuł": 211,
+    "Cebula": 72,
+    "Czosnek": 22,
+    "Masło klarowane": 378,
+    "Bulion warzywny": 30,
+    "Sól": 0,
+    "Pieprz": 3,
+    "Serek typu Philadelphia": 0
+  },
+  "szacunkowe_makroskładniki_g_całości": {
+    "Brokuł": {
+      "Białko": 17.5,
+      "Tłuszcz": 2.3,
+      "Węglowodany": 25
+    },
+    "Cebula": {
+      "Białko": 2,
+      "Tłuszcz": 0.2,
+      "Węglowodany": 13.8
+    },
+    "Czosnek": {
+      "Białko": 1,
+      "Tłuszcz": 0.1,
+      "Węglowodany": 4.6
+    },
+    "Masło klarowane": {
+      "Białko": 0,
+      "Tłuszcz": 42,
+      "Węglowodany": 0
+    },
+    "Bulion warzywny": {
+      "Białko": 1.5,
+      "Tłuszcz": 0.8,
+      "Węglowodany": 4
+    },
+    "Sól": {
+      "Białko": 0,
+      "Tłuszcz": 0,
+      "Węglowodany": 0
+    },
+    "Pieprz": {
+      "Białko": 0.1,
+      "Tłuszcz": 0,
+      "Węglowodany": 0.4
+    },
+    "Serek typu Philadelphia": {
+      "Białko": 0,
+      "Tłuszcz": 0,
+      "Węglowodany": 0
+    }
+  },
+  "uwagi": [
+    "Szacunek bez serka i dodatków. Przyjęto 620 g surowych różyczek, ok. 180 g obranej cebuli, cały tłuszcz i lekki bulion (4 kcal/100 ml)."
+  ]
+}
