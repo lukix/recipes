@@ -1,0 +1,129 @@
+{
+  "przepis": "Penne bolognese",
+  "źródło": "https://aniagotuje.pl/przepis/szybkie-i-doskonale-spaghetti",
+  "zmiany": [
+    {
+      "składnik": "Makaron",
+      "oryginał": "500 g spaghetti",
+      "moja_wersja": "500 g penne"
+    },
+    {
+      "składnik": "Bulion",
+      "oryginał": "Do 1 l, na początek do 500 ml",
+      "moja_wersja": "500 ml",
+      "powód": "Ta ilość zawsze wystarczała podczas gotowania."
+    },
+    {
+      "składnik": "Boczek",
+      "oryginał": "Opcjonalnie 200 g boczku, guanciale lub pancetty",
+      "moja_wersja": "Pominąć wraz z podsmażaniem."
+    },
+    {
+      "składnik": "Bazylia",
+      "oryginał": "Do dekoracji",
+      "moja_wersja": "Oznaczyć jako opcjonalną."
+    },
+    {
+      "składnik": "Wołowina mielona",
+      "oryginał": "500 g",
+      "moja_wersja": "400 g",
+      "powód": "Jedno opakowanie sklepowe."
+    }
+  ],
+  "uwagi": [
+    "Oregano jest opcjonalne już w oryginale.",
+    "5 l wody podawać tylko w kroku gotowania makaronu."
+  ],
+  "porcje": 5,
+  "szacunkowe_kcal_całości": {
+    "Penne suche 500 g": 1750,
+    "Olej 55 g (4 łyżki)": 486,
+    "Parmezan 40 g": 172,
+    "Cebula 300 g": 120,
+    "Marchew 200 g": 82,
+    "Seler 180 g": 25,
+    "Czosnek 10 g": 15,
+    "Pomidory 400 g": 88,
+    "Koncentrat 60 g": 49,
+    "Bulion 500 ml": 50,
+    "Mleko 83 ml": 50,
+    "Wino 187,5 ml przed duszeniem": 150,
+    "Wołowina 15% tłuszczu 400 g": 860
+  },
+  "szacunkowe_makroskładniki_g_całości": {
+    "Penne suche 500 g": {
+      "Białko": 62.5,
+      "Tłuszcz": 7.5,
+      "Węglowodany": 355
+    },
+    "Olej 55 g (4 łyżki)": {
+      "Białko": 0,
+      "Tłuszcz": 55,
+      "Węglowodany": 0
+    },
+    "Parmezan 40 g": {
+      "Białko": 15,
+      "Tłuszcz": 11.6,
+      "Węglowodany": 1.6
+    },
+    "Cebula 300 g": {
+      "Białko": 3.3,
+      "Tłuszcz": 0.3,
+      "Węglowodany": 22.8
+    },
+    "Marchew 200 g": {
+      "Białko": 1.8,
+      "Tłuszcz": 0.5,
+      "Węglowodany": 13.6
+    },
+    "Seler 180 g": {
+      "Białko": 1.2,
+      "Tłuszcz": 0.3,
+      "Węglowodany": 2.5
+    },
+    "Czosnek 10 g": {
+      "Białko": 0.6,
+      "Tłuszcz": 0,
+      "Węglowodany": 3.1
+    },
+    "Pomidory 400 g": {
+      "Białko": 4.4,
+      "Tłuszcz": 0.8,
+      "Węglowodany": 13.2
+    },
+    "Koncentrat 60 g": {
+      "Białko": 2.6,
+      "Tłuszcz": 0.3,
+      "Węglowodany": 8.9
+    },
+    "Bulion 500 ml": {
+      "Białko": 5,
+      "Tłuszcz": 2,
+      "Węglowodany": 3
+    },
+    "Mleko 83 ml": {
+      "Białko": 2.7,
+      "Tłuszcz": 2.7,
+      "Węglowodany": 4
+    },
+    "Wino 187,5 ml przed duszeniem": {
+      "Białko": 0.1,
+      "Tłuszcz": 0,
+      "Węglowodany": 4.5
+    },
+    "Wołowina 15% tłuszczu 400 g": {
+      "Białko": 74.4,
+      "Tłuszcz": 60.0,
+      "Węglowodany": 0.0
+    }
+  },
+  "miary_orientacyjne": {
+    "szklanka_ml": 250,
+    "wino_g": 185,
+    "koncentrat_g": 60,
+    "bulion_g": 500,
+    "olej_g": 55,
+    "mleko_g": 86,
+    "parmezan_g": 40
+  }
+}
