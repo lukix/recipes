@@ -94,3 +94,38 @@ li {
     aspect-ratio: 1.8;
   }
 }
+.grind {
+  display: grid;
+  grid-template-columns: 1fr 30%;
+  align-items: center;
+}
+.grind .ingredient {
+  grid-area: 1 / 2 / 3;
+  --x: 0%;
+  --y: 24.6%;
+  width: min(96%, 160px);
+  justify-self: center;
+}
+.dough {
+  width: min(100%, 300px);
+  margin: 0 auto 12px;
+  border-radius: 12px;
+}
+.groups {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: auto 0;
+  padding: 18px 0;
+  font-weight: bold;
+  color: var(--red);
+}
+.groups span {
+  width: 23%;
+  aspect-ratio: 1;
+  background: #ffe4bb;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+}
