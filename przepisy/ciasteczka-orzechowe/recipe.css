@@ -84,19 +84,6 @@ main .tiles {
 .timing span + span {
   border-left: 1px solid #deb995;
 }
-details {
-  margin-top: 16px;
-  border-top: 1px solid #ebcba8;
-  font-size: 15px;
-  color: #624736;
-}
-summary {
-  padding: 12px 4px;
-  cursor: pointer;
-}
-li {
-  margin: 6px 0;
-}
 @media (max-width: 700px) {
   .tiles,
   main .tiles {

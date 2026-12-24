@@ -1,31 +1,11 @@
 {
   "przepis": "Ciasteczka orzechowe",
-  "źródło": "Przepis domowy i notatki z prób",
+  "źródło": "Przepis domowy",
   "porcje": 1,
   "podział_ciasta": "3 części po ok. 120 g, z każdej 16 kulek po ok. 7,5 g.",
   "jednostka": "porcja",
-  "uwagi": [
-    "32 sztuki — trochę za duże. Pieczenie 40 min, obrót blachy po 20 min.",
-    "48 sztuk — najlepsza wielkość. Czas pieczenia do potwierdzenia.",
-    "64 sztuki — nieco za małe i dużo lepienia. Pieczenie 25–35 min, obrót blachy w połowie."
-  ],
-  "zmiany": [
-    {
-      "składnik": "Porcja",
-      "oryginał": "96 sztuk",
-      "moja_wersja": "1 porcja to 48 ciasteczek."
-    },
-    {
-      "składnik": "Jajka",
-      "oryginał": "1 jajko i 1 żółtko na 96 sztuk",
-      "moja_wersja": "1 całe jajko bez dodatkowego żółtka."
-    },
-    {
-      "składnik": "Pieczenie",
-      "oryginał": "160°C przez 5–10 min",
-      "moja_wersja": "W praktyce ciastka pieką się dłużej. Ustawienie z prób to 165°C, góra–dół, z obrotem blachy w połowie."
-    }
-  ],
+  "uwagi": [],
+  "zmiany": [],
   "składniki": [
     {
       "nazwa": "Mąka tortowa",
@@ -61,7 +41,7 @@
   "pieczenie": {
     "temperatura_C": 165,
     "tryb": "góra–dół",
-    "szacowany_czas_min": [
+    "czas_min": [
       30,
       40
     ],
