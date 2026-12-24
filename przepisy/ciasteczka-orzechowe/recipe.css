@@ -40,11 +40,13 @@ main .tiles {
   background: url(ciastka.webp) left 54.6% / 202% auto;
   aspect-ratio: 1.43;
 }
-.bowl, .cut, .done {
+.bowl {
   background-image: url(formowanie.webp);
 }
+.cut, .done { background-image: url(owalne.webp); }
 .cut {
-  background-position: right 12%;
+  background-position: center top;
+  background-size: 154% auto;
 }
 .bowl {
   background-position: left 17%;
