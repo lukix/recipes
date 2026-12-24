@@ -43,7 +43,7 @@ main .tiles {
 .bowl {
   background-image: url(formowanie.webp);
 }
-.cut { background-image: url(owalne.webp); }
+.cut, .done { background-image: url(owalne.webp); }
 .cut {
   background-position: center top;
   background-size: 154% auto;
@@ -64,9 +64,9 @@ main .tiles {
 .mix .photo { border-radius: 12px; margin: 0 0 8px; }
 
 .done {
-  background: url(puder.webp) center center / cover;
-
-  aspect-ratio: 2;
+  background-position: center bottom;
+  background-size: 100% auto;
+  aspect-ratio: 2.3;
 }
 .timing {
   display: grid;
@@ -97,7 +97,7 @@ main .tiles {
     font-size: 16px;
   }
   .done {
-
+    background-size: 140%;
     aspect-ratio: 1.8;
   }
 }
