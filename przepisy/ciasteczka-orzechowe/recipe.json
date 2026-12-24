@@ -29,7 +29,7 @@
     },
     {
       "nazwa": "Jajko",
-      "ilość": "1 szt. (ok. 50 g bez skorupki)",
+      "ilość": "1 szt.",
       "opcjonalny": false
     },
     {
@@ -45,9 +45,9 @@
       30,
       40
     ],
-    "obrót": "180° w połowie"
+    "obrót": "Obróć blachę w połowie pieczenia"
   },
-  "założenia": "Orzechy włoskie, masło 82%, jajko 50 g. Puder pominięty w wyliczeniach, ilość nieznana.",
+  "założenia": "Orzechy włoskie, masło 82%, jedno jajko. Puder pominięty w wyliczeniach, ilość nieznana.",
   "szacunkowe_kcal_całości": {
     "Mąka tortowa": 518,
     "Masło": 744,
