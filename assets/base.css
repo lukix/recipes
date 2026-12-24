@@ -1,0 +1,25 @@
+.back {
+  display: inline-block;
+  color: #a21f10;
+  font: bold 16px Arial;
+  text-decoration: none;
+  padding: 15px 0;
+}
+.back:hover {
+  text-decoration: underline;
+}
+body {
+  background: #fff8ee;
+  color: #331e16;
+  font-family: Arial, sans-serif;
+}
+.placeholder {
+  max-width: 920px;
+  margin: auto;
+  padding: 20px;
+  font-size: 18px;
+}
+.placeholder h1 {
+  margin-top: 12vh;
+  letter-spacing: -0.04em;
+}

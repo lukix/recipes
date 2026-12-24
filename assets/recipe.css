@@ -1,0 +1,389 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  max-width: 980px;
+  margin: auto;
+  padding: 2vw;
+  background: #fff8ee;
+  color: #291c14;
+  font:
+    17px/1.4 Arial,
+    sans-serif;
+  --red: #b52211;
+}
+header {
+  background: var(--red);
+  color: white;
+  padding: 18px;
+  border-radius: 16px;
+  text-align: center;
+}
+h1 {
+  font-size: clamp(28px, 5vw, 48px);
+  letter-spacing: -0.04em;
+  margin: 0;
+  line-height: 1.15;
+}
+header p {
+  margin: 8px 0 0;
+  font-weight: bold;
+  font-size: 15px;
+}
+main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 14px 0;
+  counter-reset: n;
+}
+article {
+  border: 1px solid #ebcba8;
+  border-radius: 15px;
+  overflow: hidden;
+  background: white;
+  display: flex;
+  flex-direction: column;
+}
+h2 {
+  display: flex;
+  align-items: center;
+  font-size: 21px;
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+  margin: 14px 15px 6px;
+  gap: 10px;
+}
+h2:before {
+  counter-increment: n;
+  content: counter(n);
+  background: var(--red);
+  color: white;
+  border-radius: 50%;
+  min-width: 34px;
+  text-align: center;
+  line-height: 34px;
+}
+p {
+  margin: 4px 16px 10px;
+}
+b,
+a {
+  color: var(--red);
+}
+figure {
+  aspect-ratio: 2.02;
+  margin: auto 0 0;
+  position: relative;
+}
+figure:after {
+  content: "➜";
+  position: absolute;
+  left: 42%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--red);
+  background: #fffaf0;
+  border-radius: 50%;
+  text-align: center;
+  font: bold 25px/35px Arial;
+  width: 35px;
+}
+.cook:after {
+  display: none;
+}
+.wide {
+  grid-column: 1/-1;
+}
+aside {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 16px 16px;
+  background: #fff0d9;
+  border-radius: 10px;
+  padding: 12px;
+  gap: 8px;
+}
+aside span {
+  flex: 1;
+  text-align: center;
+}
+aside b {
+  display: block;
+  font-size: 21px;
+}
+aside span + span {
+  border-left: 1px solid #debd99;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+}
+a {
+  text-underline-offset: 4px;
+}
+@media (max-width: 720px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+  body {
+    padding: 10px;
+  }
+  aside {
+    font-size: 14px;
+    margin: 8px;
+    padding: 10px 2px;
+  }
+  h2 {
+    font-size: 19px;
+  }
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  padding: 12px 0 0;
+}
+label {
+  border: none;
+  background: none;
+  color: var(--red);
+  font: bold 17px Arial;
+  padding: 10px 20px;
+  border-radius: 24px;
+  cursor: pointer;
+}
+:checked#view3 ~ nav [for="view3"],
+:checked#view1 ~ nav [for="view1"],
+:checked#view2 ~ nav [for="view2"],
+:checked#mode1 ~ nav [for="mode1"],
+:checked#mode2 ~ nav [for="mode2"] {
+  background: #381f16;
+  color: white;
+}
+[hidden] {
+  display: none !important;
+}
+section {
+  background: white;
+  border: 1px solid #ebcba8;
+  padding: 12px;
+  border-radius: 16px;
+  margin-top: 14px;
+}
+section label {
+  font-size: 15px;
+  padding: 8px 14px;
+}
+section nav {
+  padding: 0 0 12px;
+}
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.22;
+}
+.tiles div {
+  padding: 10px 4px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 4px;
+}
+.ingredient {
+  display: block;
+  width: min(90%, 88px);
+  aspect-ratio: 1;
+  background: url(skladniki.webp) no-repeat;
+  background-size: 400% 500%;
+}
+#mode2:checked ~ .tiles {
+  display: block;
+  text-align: left;
+  font-size: 16px;
+}
+#mode2:checked ~ .tiles div {
+  flex-direction: row;
+  justify-content: space-between;
+  border-top: 1px solid #eee0cf;
+  gap: 16px;
+}
+#mode2:checked ~ .tiles b {
+  text-align: right;
+}
+#mode2:checked ~ .tiles i {
+  display: none;
+}
+
+input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+input:focus-visible ~ nav {
+  outline: 2px solid teal;
+}
+#view1:checked ~ section,
+#view2:checked ~ main {
+  display: none;
+}
+@media (max-width: 800px) {
+  .tiles {
+    grid-template-columns: repeat(3, 1fr);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+}
+section h3 {
+  border-top: 1px solid #ebcba8;
+  padding-top: 14px;
+  color: var(--red);
+  margin: 16px 0 6px;
+}
+
+#view3:checked ~ main,
+#view3:checked ~ section,
+#view3:not(:checked) ~ .energy {
+  display: none;
+}
+.energy {
+  max-width: 640px;
+  margin: 16px auto;
+  padding: clamp(14px, 4vw, 32px);
+  background: white;
+  border: 1px solid #ebcba8;
+  border-radius: 16px;
+}
+.energy p {
+  margin: 8px 0;
+}
+.energy strong {
+  font-size: clamp(28px, 6vw, 42px);
+  color: var(--red);
+}
+.energy div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid #eedbcc;
+  padding: 9px 0;
+}
+.energy b {
+  white-space: nowrap;
+}
+.energy small {
+  display: block;
+  color: #624736;
+  margin-top: 16px;
+}
+@media (max-width: 450px) {
+  body > nav label {
+    font-size: 14px;
+    padding: 11px 6px;
+    white-space: nowrap;
+  }
+}
+.energy table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff5e6;
+  font-size: clamp(14px, 3vw, 17px);
+}
+.energy caption {
+  text-align: left;
+  font-weight: bold;
+  margin: 12px 0 6px;
+}
+.energy td,
+.energy th {
+  padding: 9px 5px;
+  text-align: right;
+  border-bottom: 1px solid #ebcba8;
+}
+.energy tbody th {
+  text-align: left;
+  font-weight: normal;
+}
+.energy td:nth-child(2) {
+  font-weight: bold;
+  color: var(--red);
+}
+
+@media (max-width: 450px) {
+  .recipe > nav label {
+    font-size: 14px;
+    padding: 11px 6px;
+  }
+}
+.changes summary {
+  cursor: pointer;
+  padding: 12px 4px;
+}
+.changes ul {
+  margin: 0 0 12px;
+  padding-left: 26px;
+}
+.changes li {
+  margin: 5px 0;
+}
+.ingredient.cebula {
+  background-position: 0% 0%;
+}
+.ingredient.marchew {
+  background-position: 33.333333333333336% 0%;
+}
+.ingredient.seler {
+  background-position: 66.66666666666667% 0%;
+}
+.ingredient.czosnek {
+  background-position: 100% 0%;
+}
+.ingredient.wolowina {
+  background-position: 0% 25%;
+}
+.ingredient.boczek {
+  background-position: 33.333333333333336% 25%;
+}
+.ingredient.olej {
+  background-position: 66.66666666666667% 25%;
+}
+.ingredient.spaghetti {
+  background-position: 100% 25%;
+}
+.ingredient.bulion {
+  background-position: 0% 50%;
+}
+.ingredient.wino {
+  background-position: 33.333333333333336% 50%;
+}
+.ingredient.pomidory {
+  background-position: 66.66666666666667% 50%;
+}
+.ingredient.koncentrat {
+  background-position: 100% 50%;
+}
+.ingredient.sol {
+  background-position: 0% 75%;
+}
+.ingredient.pieprz {
+  background-position: 33.333333333333336% 75%;
+}
+.ingredient.oregano {
+  background-position: 66.66666666666667% 75%;
+}
+.ingredient.mleko {
+  background-position: 100% 75%;
+}
+.ingredient.parmezan {
+  background-position: 0% 100%;
+}
+.ingredient.bazylia {
+  background-position: 33.333333333333336% 100%;
+}
+.ingredient.woda {
+  background-position: 66.67% 100%;
+}

@@ -125,5 +125,92 @@
     "olej_g": 55,
     "mleko_g": 86,
     "parmezan_g": 40
-  }
+  },
+  "składniki": [
+    {
+      "nazwa": "Cebula",
+      "ilość": "1 duża · do 300 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Marchew",
+      "ilość": "1–2 szt. · 200 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Seler naciowy",
+      "ilość": "3 łodygi · 180 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Czosnek",
+      "ilość": "2 ząbki · 10 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Wołowina mielona (może być z wieprzowiną)",
+      "ilość": "400 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Olej do smażenia",
+      "ilość": "4 łyżki (ok. 55 g)",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Penne",
+      "ilość": "500 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Bulion wołowy lub warzywny",
+      "ilość": "500 ml (ok. 500 g)",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Wino wytrawne białe lub czerwone",
+      "ilość": "¾ szklanki (ok. 185 g)",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Pomidory krojone z puszki",
+      "ilość": "400 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Koncentrat pomidorowy",
+      "ilość": "3 solidne łyżki (ok. 60 g)",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Sól",
+      "ilość": "1 łyżeczka + 1 łyżka do wody",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Pieprz",
+      "ilość": "1 płaska łyżeczka",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Mleko pełnotłuste",
+      "ilość": "⅓ szklanki (ok. 86 g)",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Parmezan",
+      "ilość": "do posypania (ok. 40 g)",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Oregano",
+      "ilość": "1 łyżeczka",
+      "opcjonalny": true
+    },
+    {
+      "nazwa": "Świeża bazylia",
+      "ilość": "do dekoracji",
+      "opcjonalny": true
+    }
+  ]
 }
