@@ -1,7 +1,7 @@
 {
   "przepis": "Kasza bulgur z kurczakiem i warzywami",
   "źródło": "https://www.youtube.com/watch?v=ZGVPHZ71skQ&t=350s",
-  "porcje": 4,
+  "porcje": 3,
   "zmiany": [
     {
       "składnik": "Cały przepis",
@@ -42,7 +42,7 @@
     },
     {
       "nazwa": "Oliwa z oliwek",
-      "ilość": "do smażenia · ok. 1 łyżka (14 g)",
+      "ilość": "5 łyżek · ok. 70 g (2 do smażenia, 3 na koniec)",
       "opcjonalny": false
     },
     {
@@ -57,7 +57,7 @@
     }
   ],
   "miary_orientacyjne": [
-    "Do obliczeń przyjęto 4 porcje, 400 g surowej piersi z kurczaka, 300 g suchej kaszy, 180 g oczyszczonej papryki, 400 g cebuli, 10 g czosnku, 2 puszki pomidorów po 400 g i 14 g oliwy. Pominięto przyprawy."
+    "Do obliczeń przyjęto 3 porcje, 400 g surowej piersi z kurczaka, 300 g suchej kaszy, 180 g oczyszczonej papryki, 400 g cebuli, 10 g czosnku, 2 puszki pomidorów po 400 g i 70 g oliwy (5 łyżek po ok. 14 g). Pominięto przyprawy."
   ],
   "szacunkowe_kcal_całości": {
     "Kurczak w paskach": 440,
@@ -66,7 +66,7 @@
     "Cebula czerwona": 160,
     "Czosnek": 15,
     "Pomidory krojone": 192,
-    "Oliwa z oliwek": 124,
+    "Oliwa z oliwek": 620,
     "Sól": 0,
     "Pieprz": 0
   },
@@ -103,7 +103,7 @@
     },
     "Oliwa z oliwek": {
       "Białko": 0,
-      "Tłuszcz": 14,
+      "Tłuszcz": 70,
       "Węglowodany": 0
     },
     "Sól": {
