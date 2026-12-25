@@ -1,0 +1,97 @@
+{
+  "przepis": "Naleśniki",
+  "źródło": "Przepis domowy",
+  "porcje": 7,
+  "jednostka": "naleśnik",
+  "wydajność": "6–8 sztuk zależnie od grubości",
+  "zmiany": [],
+  "składniki": [
+    {
+      "nazwa": "Jajka",
+      "ilość": "2 szt.",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Mąka pszenna",
+      "ilość": "230 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Mleko",
+      "ilość": "265 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Woda",
+      "ilość": "265 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Proszek do pieczenia",
+      "ilość": "szczypta",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Sól",
+      "ilość": "½ łyżeczki",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Olej",
+      "ilość": "do smażenia",
+      "opcjonalny": false
+    }
+  ],
+  "miary_orientacyjne": [
+    "10 g oleju wyłącznie do oszacowania wartości odżywczych."
+  ],
+  "szacunkowe_kcal_całości": {
+    "Jajka": 144,
+    "Mąka pszenna": 793.5,
+    "Mleko": 132.5,
+    "Woda": 0,
+    "Proszek do pieczenia": 0,
+    "Sól": 0,
+    "Olej": 88.4
+  },
+  "szacunkowe_makroskładniki_g_całości": {
+    "Jajka": {
+      "Białko": 12.6,
+      "Tłuszcz": 9.6,
+      "Węglowodany": 0.8
+    },
+    "Mąka pszenna": {
+      "Białko": 23,
+      "Tłuszcz": 2.3,
+      "Węglowodany": 165.6
+    },
+    "Mleko": {
+      "Białko": 9.01,
+      "Tłuszcz": 5.3,
+      "Węglowodany": 12.72
+    },
+    "Woda": {
+      "Białko": 0,
+      "Tłuszcz": 0,
+      "Węglowodany": 0
+    },
+    "Proszek do pieczenia": {
+      "Białko": 0,
+      "Tłuszcz": 0,
+      "Węglowodany": 0
+    },
+    "Sól": {
+      "Białko": 0,
+      "Tłuszcz": 0,
+      "Węglowodany": 0
+    },
+    "Olej": {
+      "Białko": 0,
+      "Tłuszcz": 10,
+      "Węglowodany": 0
+    }
+  },
+  "uwagi": [
+    "Obliczenia dla 7 naleśników bez nadzienia. Przyjęto mąkę pszenną (345 kcal/100 g), mleko 2% (50 kcal/100 g), 2 jajka (po 72 kcal) i ok. 10 g oleju na całą partię. Pominięto szczyptę proszku do pieczenia."
+  ]
+}

@@ -4,13 +4,86 @@
     name="viewport"
     content="width=device-width,initial-scale=1"
   />
-  <title>Naleśniki · Moje przepisy</title
-  ><link rel="stylesheet" href="../../assets/base.css" />
-  <body class="placeholder">
+  <title>Naleśniki • Krok po kroku</title>
+  <link rel="stylesheet" href="../../assets/base.css" /><link
+    rel="stylesheet"
+    href="../../assets/recipe.css"
+  /><link
+    rel="stylesheet"
+    href="recipe.css"
+  /><!-- Różnice względem źródła zapisuj w recipe.json -->
+  <body>
     <a class="back" href="../../">← Wszystkie przepisy</a>
-    <main>
-      <h1>Naleśniki</h1>
-      <p>Przepis w przygotowaniu</p>
-    </main>
-  </body>
-</html>
+    <div class="recipe" id="nalesniki">
+      <header>
+        <h1>Naleśniki</h1>
+        <p>6–8 sztuk · zależnie od grubości</p>
+      </header>
+      <input type="radio" name="view" id="view1" checked /><input
+        type="radio"
+        name="view"
+        id="view2"
+      /><input type="radio" name="view" id="view3" />
+      <nav aria-label="Widok przepisu">
+        <label for="view1">Przepis</label><label for="view2">Składniki</label
+        ><label for="view3">Porcje</label>
+      </nav>
+      <section>
+        <input type="radio" name="mode" id="mode1" checked /><input
+          type="radio"
+          name="mode"
+          id="mode2"
+        />
+        <nav aria-label="Układ składników">
+          <label for="mode1">Zdjęcia</label><label for="mode2">Lista</label>
+        </nav>
+        <div class="tiles">
+<div><i class="ingredient photo eggs"></i><span>Jajka</span><b>2 szt.</b></div>
+<div><i class="ingredient photo flour"></i><span>Mąka pszenna</span><b>230 g</b></div>
+<div><i class="ingredient mleko"></i><span>Mleko</span><b>265 g</b></div>
+<div><i class="ingredient photo powder"></i><span>Proszek do pieczenia</span><b>szczypta</b></div>
+<div><i class="ingredient sol"></i><span>Sól</span><b>½ łyżeczki</b></div>
+<div><i class="ingredient olej"></i><span>Olej</span><b>do smażenia</b></div>
+</div>
+</section>
+<main>
+<article class="wide batter">
+<h2>Zmiksuj ciasto</h2>
+<div class="tiles">
+<div><i class="ingredient photo eggs"></i><span>Jajka</span><b>2 szt.</b></div>
+<div><i class="ingredient photo flour"></i><span>Mąka pszenna</span><b>230 g</b></div>
+<div><i class="ingredient mleko"></i><span>Mleko</span><b>265 g</b></div>
+<div><i class="ingredient woda"></i><span>Woda</span><b>265 g</b></div>
+<div><i class="ingredient photo powder"></i><span>Proszek do pieczenia</span><b>szczypta</b></div>
+<div><i class="ingredient sol"></i><span>Sól</span><b>½ łyżeczki</b></div>
+</div>
+<p>Połącz wszystko w misce. Miksuj, aż ciasto będzie <b>gładkie, bez grudek</b>.</p>
+<i class="photo mix"></i>
+</article>
+<article>
+<h2>Posmaruj patelnię olejem</h2>
+<div class="action"><i class="photo brush"></i><p>Rozgrzej patelnię na średniej mocy. <b>Silikonowym pędzelkiem</b> rozprowadź cienką warstwę oleju.</p></div>
+</article>
+<article>
+<h2>Rozlej ciasto</h2>
+<div class="action"><i class="photo pour"></i><p>Wlej porcję ciasta i od razu przechylaj patelnię, żeby <b>cienko pokryć całe dno</b>.</p></div>
+</article>
+<article class="wide">
+<h2>Obróć, gdy wierzch wyschnie</h2>
+<div class="stages">
+<div><i class="photo dry"></i><b>Wierzch jest matowy?</b>Podważ brzeg łopatką i obróć naleśnik.</div>
+<div><i class="photo turned"></i><b>Dosmaż drugą stronę.</b>Gdy lekko się zrumieni, przełóż na talerz.</div>
+<div><i class="photo stack"></i><span><b>Usmaż resztę naleśników.</b>W razie potrzeby ponownie posmaruj patelnię olejem.</span></div>
+</div>
+</article>
+</main>
+<div class="energy"><b>6–8 sztuk zależnie od grubości</b>
+<p><strong>ok. 165 kcal</strong> na naleśnik przy 7 sztukach</p>
+<table><caption>Szacunkowe wartości bez nadzienia</caption>
+<thead><tr><th></th><th>1 szt.</th><th>7 szt.</th></tr></thead><tbody>
+<tr><th>Energia</th><td>165 kcal</td><td>1158 kcal</td></tr>
+<tr><th>Białko</th><td>6,4 g</td><td>44,6 g</td></tr>
+<tr><th>Tłuszcz</th><td>3,9 g</td><td>27,2 g</td></tr>
+<tr><th>Węglowodany</th><td>25,6 g</td><td>179,1 g</td></tr>
+</tbody></table><small>Obliczenia dla 7 naleśników bez nadzienia. Przyjęto mąkę pszenną (345 kcal/100 g), mleko 2% (50 kcal/100 g), 2 jajka (po 72 kcal) i ok. 10 g oleju na całą partię. Pominięto szczyptę proszku do pieczenia.</small></div>
+</div></body></html>
