@@ -42,7 +42,7 @@
     },
     {
       "nazwa": "Oliwa z oliwek",
-      "ilość": "5 łyżek · ok. 70 g (2 do smażenia, 3 na koniec)",
+      "ilość": "5 łyżek · 75 g (2 do smażenia, 3 na koniec)",
       "opcjonalny": false
     },
     {
@@ -57,7 +57,7 @@
     }
   ],
   "miary_orientacyjne": [
-    "Do obliczeń przyjęto 3 porcje, 400 g surowej piersi z kurczaka, 300 g suchej kaszy, 180 g oczyszczonej papryki, 400 g cebuli, 10 g czosnku, 2 puszki pomidorów po 400 g i 70 g oliwy (5 łyżek po ok. 14 g). Pominięto przyprawy."
+    "Do obliczeń przyjęto 3 porcje, 400 g surowej piersi z kurczaka, 300 g suchej kaszy, 180 g oczyszczonej papryki, 400 g cebuli, 10 g czosnku, 2 puszki pomidorów po 400 g i 75 g oliwy (umownie 15 g na łyżkę). Pominięto przyprawy."
   ],
   "szacunkowe_kcal_całości": {
     "Kurczak w paskach": 440,
@@ -66,7 +66,7 @@
     "Cebula czerwona": 160,
     "Czosnek": 15,
     "Pomidory krojone": 192,
-    "Oliwa z oliwek": 620,
+    "Oliwa z oliwek": 663,
     "Sól": 0,
     "Pieprz": 0
   },
@@ -103,7 +103,7 @@
     },
     "Oliwa z oliwek": {
       "Białko": 0,
-      "Tłuszcz": 70,
+      "Tłuszcz": 75,
       "Węglowodany": 0
     },
     "Sól": {

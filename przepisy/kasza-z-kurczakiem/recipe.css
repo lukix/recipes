@@ -4,10 +4,10 @@
   background: url(bulgur.webp) var(--x,1%) var(--y,1%) / 306% auto;
   border-radius:12px;
 }
-.dice, .purple, .pan { --x:50% }
+.dice, .purple { --x:50% }
 .minced, .grain, .dish { --x:99% }
 .red, .purple, .grain { --y:50% }
-.pan, .dish { --y:99% }
+.dish { --y:99% }
 .prep,.flow { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:10px 14px 16px; text-align:center }
 .prep figure { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-bottom:8px }
 figure:after { left:50% }
@@ -31,3 +31,4 @@ figure .ingredient { width:100%; align-self:center }
 .season i { margin:0 auto 5px }
 .season .raw { width:95% }
 .pan,.dish { width:min(50%,200px); margin:auto auto 12px }
+.recipe .pan { background: url(patelnia.webp) center / cover }
