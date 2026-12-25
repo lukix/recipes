@@ -2,12 +2,23 @@
   "przepis": "Krem z brokułów",
   "źródło": "https://aniagotuje.pl/przepis/krem-z-brokulow",
   "porcje": 4,
-  "zmiany": [],
+  "zmiany": [
+    {
+      "składnik": "Brokuł",
+      "oryginał": "1 kg świeżych brokułów",
+      "moja_wersja": "1 kg świeżych brokułów lub ok. 620 g mrożonych różyczek"
+    },
+    {
+      "składnik": "Cebula i czosnek",
+      "oryginał": "Cebulę smaż 5 minut, następnie dodaj czosnek i wymieszaj.",
+      "moja_wersja": "Podsmaż cebulę, następnie dodaj czosnek i krótko podsmaż razem."
+    }
+  ],
   "masa_zupy_g": 1350,
   "składniki": [
     {
       "nazwa": "Brokuł",
-      "ilość": "1 duży lub 2 małe · 1 kg",
+      "ilość": "1 kg świeżych brokułów lub ok. 620 g mrożonych różyczek",
       "opcjonalny": false
     },
     {

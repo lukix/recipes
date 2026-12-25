@@ -14,7 +14,15 @@ figure:after { left:50% }
 .row .ingredient { justify-self:center }
 .row span { font-size:15px; padding:4px }
 .row b { display:block; font-size:23px }
-main .tiles { grid-template-columns:repeat(3,1fr); margin:0 10px }
+main .tiles { grid-template-columns:repeat(4,minmax(0,1fr)); margin:0 10px }
 .pair { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:12px; margin:12px }
 .pair p { margin:0 0 8px }
 .pair b { display:block }
+.stock { display:grid; grid-template-columns:1fr auto; align-items:center; padding-right:12px }
+.stock i { grid-area:1/2/3/3; width:76px }
+aside .ingredient { margin:0 auto 6px }
+@media(max-width:480px) {
+  main .tiles { grid-template-columns:repeat(2,1fr) }
+  .stock i { width:60px }
+}
+@media(min-width:721px) { .finish { display:grid; grid-template-columns:1fr 1fr; align-content:center } .finish .pair { grid-area:1/2/3/3 } }
