@@ -1,0 +1,123 @@
+{
+  "przepis": "Kasza bulgur z kurczakiem i warzywami",
+  "źródło": "https://www.youtube.com/watch?v=ZGVPHZ71skQ&t=350s",
+  "porcje": 4,
+  "zmiany": [
+    {
+      "składnik": "Cały przepis",
+      "oryginał": "Policzona Szama, od 5:50",
+      "moja_wersja": "Przepis był przez lata modyfikowany. To moja domowa wersja."
+    }
+  ],
+  "składniki": [
+    {
+      "nazwa": "Kurczak w paskach",
+      "ilość": "400 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Kasza bulgur",
+      "ilość": "300 g suchej kaszy",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Papryka żółta",
+      "ilość": "1 szt. · ok. 180 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Cebula czerwona",
+      "ilość": "2 średnie · ok. 400 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Czosnek",
+      "ilość": "2 ząbki · ok. 10 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Pomidory krojone",
+      "ilość": "2 puszki · ok. 800 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Oliwa z oliwek",
+      "ilość": "do smażenia · ok. 1 łyżka (14 g)",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Sól",
+      "ilość": "do smaku",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Pieprz",
+      "ilość": "do smaku",
+      "opcjonalny": false
+    }
+  ],
+  "miary_orientacyjne": [
+    "Do obliczeń przyjęto 4 porcje, 400 g surowej piersi z kurczaka, 300 g suchej kaszy, 180 g oczyszczonej papryki, 400 g cebuli, 10 g czosnku, 2 puszki pomidorów po 400 g i 14 g oliwy. Pominięto przyprawy."
+  ],
+  "szacunkowe_kcal_całości": {
+    "Kurczak w paskach": 440,
+    "Kasza bulgur": 1026,
+    "Papryka żółta": 49,
+    "Cebula czerwona": 160,
+    "Czosnek": 15,
+    "Pomidory krojone": 192,
+    "Oliwa z oliwek": 124,
+    "Sól": 0,
+    "Pieprz": 0
+  },
+  "szacunkowe_makroskładniki_g_całości": {
+    "Kurczak w paskach": {
+      "Białko": 92,
+      "Tłuszcz": 8,
+      "Węglowodany": 0
+    },
+    "Kasza bulgur": {
+      "Białko": 36.9,
+      "Tłuszcz": 3.9,
+      "Węglowodany": 190.2
+    },
+    "Papryka żółta": {
+      "Białko": 1.8,
+      "Tłuszcz": 0.4,
+      "Węglowodany": 9.7
+    },
+    "Cebula czerwona": {
+      "Białko": 4.4,
+      "Tłuszcz": 0.4,
+      "Węglowodany": 30.4
+    },
+    "Czosnek": {
+      "Białko": 0.6,
+      "Tłuszcz": 0.1,
+      "Węglowodany": 3.1
+    },
+    "Pomidory krojone": {
+      "Białko": 9.6,
+      "Tłuszcz": 1.6,
+      "Węglowodany": 28.8
+    },
+    "Oliwa z oliwek": {
+      "Białko": 0,
+      "Tłuszcz": 14,
+      "Węglowodany": 0
+    },
+    "Sól": {
+      "Białko": 0,
+      "Tłuszcz": 0,
+      "Węglowodany": 0
+    },
+    "Pieprz": {
+      "Białko": 0,
+      "Tłuszcz": 0,
+      "Węglowodany": 0
+    }
+  },
+  "uwagi": [
+    "Wersja podana przez autora strony. Wartości orientacyjne dla typowych produktów."
+  ]
+}

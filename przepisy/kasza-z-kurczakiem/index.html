@@ -4,13 +4,98 @@
     name="viewport"
     content="width=device-width,initial-scale=1"
   />
-  <title>Kasza z kurczakiem i warzywami · Moje przepisy</title
-  ><link rel="stylesheet" href="../../assets/base.css" />
-  <body class="placeholder">
+  <title>Kasza bulgur z kurczakiem i warzywami • Krok po kroku</title>
+  <link rel="stylesheet" href="../../assets/base.css" /><link
+    rel="stylesheet"
+    href="../../assets/recipe.css"
+  /><link
+    rel="stylesheet"
+    href="recipe.css"
+  /><!-- Różnice względem źródła zapisuj w recipe.json -->
+  <body>
     <a class="back" href="../../">← Wszystkie przepisy</a>
-    <main>
-      <h1>Kasza z kurczakiem i warzywami</h1>
-      <p>Przepis w przygotowaniu</p>
-    </main>
-  </body>
-</html>
+    <div class="recipe" id="kasza-z-kurczakiem">
+      <header>
+        <h1>Kasza bulgur z kurczakiem i warzywami</h1>
+        <p>Ok. 4 porcje · duża patelnia i garnek</p>
+      </header>
+      <input type="radio" name="view" id="view1" checked /><input
+        type="radio"
+        name="view"
+        id="view2"
+      /><input type="radio" name="view" id="view3" />
+      <nav aria-label="Widok przepisu">
+        <label for="view1">Przepis</label><label for="view2">Składniki</label
+        ><label for="view3">Porcje</label>
+      </nav>
+      <section>
+        <input type="radio" name="mode" id="mode1" checked /><input
+          type="radio"
+          name="mode"
+          id="mode2"
+        />
+        <nav aria-label="Układ składników">
+          <label for="mode1">Zdjęcia</label><label for="mode2">Lista</label>
+        </nav>
+        <div class="tiles">
+<div><i class="ingredient pic raw"></i><span>Kurczak w paskach</span><b>400 g</b></div>
+<div><i class="ingredient pic grain"></i><span>Kasza bulgur</span><b>300 g suchej kaszy</b></div>
+<div><i class="ingredient pic"></i><span>Papryka żółta</span><b>1 szt. · ok. 180 g</b></div>
+<div><i class="ingredient pic red"></i><span>Cebula czerwona</span><b>2 średnie · ok. 400 g</b></div>
+<div><i class="ingredient czosnek"></i><span>Czosnek</span><b>2 ząbki · ok. 10 g</b></div>
+<div><i class="ingredient pomidory"></i><span>Pomidory krojone</span><b>2 puszki · ok. 800 g</b></div>
+<div><i class="ingredient olej"></i><span>Oliwa z oliwek</span><b>do smażenia · ok. 1 łyżka (14 g)</b></div>
+<div><i class="ingredient sol"></i><span>Sól</span><b>do smaku</b></div>
+<div><i class="ingredient pieprz"></i><span>Pieprz</span><b>do smaku</b></div>
+</div></section>
+<main>
+<article class="wide">
+<h2>Pokrój warzywa</h2>
+<div class="prep">
+<div><figure><i class="pic"></i><i class="pic dice"></i></figure><span><b>1 żółta papryka · ok. 180 g</b>Usuń gniazdo nasienne. Pokrój w dużą kostkę.</span></div>
+<div><figure><i class="pic red"></i><i class="pic purple"></i></figure><span><b>2 czerwone cebule · ok. 400 g</b>Obierz i pokrój w dużą kostkę.</span></div>
+<div><figure><i class="ingredient czosnek"></i><i class="pic minced"></i></figure><span><b>2 ząbki czosnku · ok. 10 g</b>Obierz i drobno posiekaj.</span></div>
+</div>
+</article>
+<article>
+<h2>Usmaż kurczaka</h2>
+<p>Rozgrzej na patelni <b>ok. 1 łyżkę oliwy (14 g)</b>. Usmaż <b>400 g kurczaka pokrojonego w paski</b> na złoto. W środku mięso powinno osiągnąć 74°C.</p>
+<figure class="fry"><i class="pic raw"></i><i class="pic pan"></i></figure>
+</article>
+<article>
+<h2>Dodawaj warzywa po kolei</h2>
+<p>Do kurczaka dodawaj po jednym składniku. Mieszaj po każdym dodaniu.</p>
+<div class="flow">
+<div><i class="pic dice"></i><b>1 papryka</b>Lekko podsmaż.</div>
+<div><i class="pic purple"></i><b>2 cebule</b>Smaż, aż zmiękną.</div>
+<div><i class="pic minced"></i><b>2 ząbki czosnku</b>Podsmaż chwilę.</div>
+</div>
+</article>
+<article>
+<h2>Dodaj pomidory</h2>
+<div class="line"><i class="ingredient pomidory"></i><p>Od razu po czosnku dodaj <b>2 puszki krojonych pomidorów</b> (ok. 800 g) razem z sokiem.</p></div>
+<p>Dopraw <b>solą i pieprzem</b>. Gotuj bez przykrycia, aż sos lekko zgęstnieje.</p>
+</article>
+<article>
+<h2>Ugotuj bulgur osobno</h2>
+<div class="line"><i class="pic grain"></i><p>Gdy sos odparowuje, ugotuj w garnku <b>300 g suchej kaszy bulgur</b> według instrukcji na opakowaniu.</p></div>
+</article>
+<article class="wide finish">
+<h2>Wymieszaj i podaj</h2>
+<p>Połącz ugotowaną kaszę z kurczakiem i warzywami. Wymieszaj, żeby sos pokrył wszystkie ziarna.</p>
+<i class="pic dish" role="img" aria-label="Bulgur wymieszany z kurczakiem i warzywami w sosie pomidorowym"></i>
+</article>
+</main>
+<div class="energy"><b>Szacunkowo 4 porcje</b>
+<p><strong>ok. 502 kcal</strong> na porcję</p>
+<table><caption>Szacunkowe wartości odżywcze</caption>
+<thead><tr><th></th><th>1 porcja</th><th>Całość</th></tr></thead><tbody>
+<tr><th>Energia</th><td>502 kcal</td><td>2006 kcal</td></tr>
+<tr><th>Białko</th><td>36,3 g</td><td>145,3 g</td></tr>
+<tr><th>Tłuszcz</th><td>7,1 g</td><td>28,4 g</td></tr>
+<tr><th>Węglowodany</th><td>65,6 g</td><td>262,2 g</td></tr>
+</tbody></table><small>Do obliczeń przyjęto 4 porcje, 400 g surowej piersi z kurczaka, 300 g suchej kaszy, 180 g oczyszczonej papryki, 400 g cebuli, 10 g czosnku, 2 puszki pomidorów po 400 g i 14 g oliwy. Pominięto przyprawy.</small></div>
+<details class="changes"><summary>Zmiany względem oryginału</summary>
+<ul><li>Przepis był przez lata modyfikowany. To moja domowa wersja.</li></ul></details>
+<footer>Inspiracja · <a href="https://www.youtube.com/watch?v=ZGVPHZ71skQ&amp;t=350s">Policzona Szama na YouTube · 5:50 ↗</a></footer>
+</div></body></html>
