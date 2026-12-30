@@ -1,0 +1,109 @@
+{
+  "przepis": "Gofry bez cukru",
+  "źródło": "https://kuchnia.przyslijprzepis.pl/artykul/pyszne-chrupiace-gofry-robie-bez-grama-cukru-rodzina-nie-wie-ze-zamieniam-go-na-1-naturalny-skladnik",
+  "autor": "Ewa Janczak-Cwil",
+  "porcje": 6,
+  "jednostka": "gofr",
+  "zmiany": [],
+  "składniki": [
+    {
+      "nazwa": "Dojrzały banan",
+      "ilość": "1 szt. · ok. 100 g miąższu",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Jajko",
+      "ilość": "1 szt.",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Mleko lub napój roślinny",
+      "ilość": "180 ml · ok. 185 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Mąka pszenna",
+      "ilość": "150 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Proszek do pieczenia",
+      "ilość": "1 łyżeczka · ok. 4 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Olej",
+      "ilość": "40 ml · ok. 37 g",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Sól",
+      "ilość": "szczypta",
+      "opcjonalny": false
+    },
+    {
+      "nazwa": "Wanilia lub cynamon",
+      "ilość": "odrobina",
+      "opcjonalny": true
+    }
+  ],
+  "miary_orientacyjne": [
+    "Mleko ok. 1,03 g/ml, olej ok. 0,92 g/ml, łyżeczka proszku ok. 4 g."
+  ],
+  "szacunkowe_kcal_całości": {
+    "Dojrzały banan": 89,
+    "Jajko": 72,
+    "Mleko lub napój roślinny": 92.5,
+    "Mąka pszenna": 517.5,
+    "Proszek do pieczenia": 2,
+    "Olej": 327.08,
+    "Sól": 0,
+    "Wanilia lub cynamon": 0
+  },
+  "szacunkowe_makroskładniki_g_całości": {
+    "Dojrzały banan": {
+      "Białko": 1.1,
+      "Tłuszcz": 0.3,
+      "Węglowodany": 20.2
+    },
+    "Jajko": {
+      "Białko": 6.3,
+      "Tłuszcz": 4.8,
+      "Węglowodany": 0.4
+    },
+    "Mleko lub napój roślinny": {
+      "Białko": 6.29,
+      "Tłuszcz": 3.7,
+      "Węglowodany": 8.88
+    },
+    "Mąka pszenna": {
+      "Białko": 15,
+      "Tłuszcz": 1.5,
+      "Węglowodany": 108
+    },
+    "Proszek do pieczenia": {
+      "Białko": 0,
+      "Tłuszcz": 0,
+      "Węglowodany": 0.5
+    },
+    "Olej": {
+      "Białko": 0,
+      "Tłuszcz": 37,
+      "Węglowodany": 0
+    },
+    "Sól": {
+      "Białko": 0,
+      "Tłuszcz": 0,
+      "Węglowodany": 0
+    },
+    "Wanilia lub cynamon": {
+      "Białko": 0,
+      "Tłuszcz": 0,
+      "Węglowodany": 0
+    }
+  },
+  "uwagi": [
+    "Autorka nie podaje liczby sztuk. Do obliczeń przyjęto 6 równych gofrów, 100 g miąższu banana, mleko 2% i 37 g oleju. Bez dodatków do podania i opcjonalnych przypraw.",
+    "Szacunki w kcal na 100 g: mąka 345, olej 884, mleko 50, banan 89. Jajko 72 kcal."
+  ]
+}

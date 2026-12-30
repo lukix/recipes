@@ -1,0 +1,21 @@
+.recipe .photo {
+  display:block;
+  aspect-ratio:1;
+  background:url(gofry.webp) var(--x,1%) var(--y,1%) / 306% auto;
+  border-radius:12px;
+}
+.mash,.powder,.bake { --x:50% }
+.egg,.spice,.cool { --x:99% }
+.flour,.powder,.spice { --y:50% }
+.mix,.bake,.cool { --y:99% }
+figure { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin: auto 14px 14px }
+figure:after { left:50% }
+main .tiles { grid-template-columns:repeat(3,1fr); margin:0 12px }
+.action { display:flex; align-items:center; margin:8px 14px 14px }
+.action i { flex:0 0 42% }
+.action p { margin:0 0 0 14px }
+aside { align-items:center }
+@media(max-width:420px) {
+  main .tiles { margin:0 4px; font-size:14px }
+  .action { margin:8px 10px 12px }
+}
