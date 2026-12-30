@@ -18,7 +18,7 @@
     },
     {
       "nazwa": "Mleko lub napój roślinny",
-      "ilość": "180 ml · ok. 185 g",
+      "ilość": "180 g",
       "opcjonalny": false
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "nazwa": "Olej",
-      "ilość": "40 ml · ok. 37 g",
+      "ilość": "40 g",
       "opcjonalny": false
     },
     {
@@ -48,15 +48,15 @@
     }
   ],
   "miary_orientacyjne": [
-    "Mleko ok. 1,03 g/ml, olej ok. 0,92 g/ml, łyżeczka proszku ok. 4 g."
+    "Umownie dla mleka i oleju 1 ml = 1 g, łyżeczka proszku ok. 4 g."
   ],
   "szacunkowe_kcal_całości": {
     "Dojrzały banan": 89,
     "Jajko": 72,
-    "Mleko lub napój roślinny": 92.5,
+    "Mleko lub napój roślinny": 90,
     "Mąka pszenna": 517.5,
     "Proszek do pieczenia": 2,
-    "Olej": 327.08,
+    "Olej": 353.6,
     "Sól": 0,
     "Wanilia lub cynamon": 0
   },
@@ -72,9 +72,9 @@
       "Węglowodany": 0.4
     },
     "Mleko lub napój roślinny": {
-      "Białko": 6.29,
-      "Tłuszcz": 3.7,
-      "Węglowodany": 8.88
+      "Białko": 6.12,
+      "Tłuszcz": 3.6,
+      "Węglowodany": 8.64
     },
     "Mąka pszenna": {
       "Białko": 15,
@@ -88,7 +88,7 @@
     },
     "Olej": {
       "Białko": 0,
-      "Tłuszcz": 37,
+      "Tłuszcz": 40,
       "Węglowodany": 0
     },
     "Sól": {
@@ -103,7 +103,7 @@
     }
   },
   "uwagi": [
-    "Autorka nie podaje liczby sztuk. Do obliczeń przyjęto 6 równych gofrów, 100 g miąższu banana, mleko 2% i 37 g oleju. Bez dodatków do podania i opcjonalnych przypraw.",
+    "Autorka nie podaje liczby sztuk. Do obliczeń przyjęto 6 równych gofrów, 100 g miąższu banana, mleko 2% i 40 g oleju. Bez dodatków do podania i opcjonalnych przypraw.",
     "Szacunki w kcal na 100 g: mąka 345, olej 884, mleko 50, banan 89. Jajko 72 kcal."
   ]
 }
